@@ -1,0 +1,14 @@
+load("@rules_scala//scala:scala.bzl", "scala_library")
+
+package(default_visibility = ["//visibility:public"])
+
+scala_library(
+    name = "planner",
+    srcs = ["PlanCompiler.scala"],
+    deps = [
+        "//analysis/graph:graph",
+        "//common/time:time",
+        "//domain/contracts:contracts",
+        "//domain/events:events",
+    ],
+)

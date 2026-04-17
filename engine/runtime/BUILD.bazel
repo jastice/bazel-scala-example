@@ -1,0 +1,14 @@
+load("@rules_scala//scala:scala.bzl", "scala_library")
+
+package(default_visibility = ["//visibility:public"])
+
+scala_library(
+    name = "runtime",
+    srcs = ["ExecutionRuntime.scala"],
+    deps = [
+        "//analysis/planner:planner",
+        "//common/codec:codec",
+        "//common/time:time",
+        "//domain/events:events",
+    ],
+)

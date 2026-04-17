@@ -1,0 +1,17 @@
+load("@rules_scala//scala:scala.bzl", "scala_library")
+
+package(default_visibility = ["//visibility:public"])
+
+scala_library(
+    name = "lab",
+    srcs = ["ScenarioLab.scala"],
+    deps = [
+        "//analysis/graph:graph",
+        "//analysis/planner:planner",
+        "//common/time:time",
+        "//domain/contracts:contracts",
+        "//domain/events:events",
+        "//engine/runtime:runtime",
+        "//engine/scheduler:scheduler",
+    ],
+)
